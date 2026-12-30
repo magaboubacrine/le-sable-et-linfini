@@ -12,7 +12,7 @@ L’ouvrage est disponible sur [Zenodo](https://doi.org/10.5281/zenodo.25163273)
 
 Ce dépôt contient une page de présentation du livre dans le fichier [`index.html`](index.html). Pour la consulter en local, ouvrez ce fichier dans un navigateur. Aucun outil ni aucune dépendance ne sont nécessaires.
 
-La page présente un parcours de Gargando à Angers et une illustration interactive pour chacun des quatre chapitres. Sélectionnez un tableau à la souris, au clavier ou sur écran tactile pour découvrir un extrait du mémoire.
+La page présente une reproduction de la couverture, un parcours de Gargando à Angers et une illustration interactive pour chacun des quatre chapitres. Sélectionnez un tableau à la souris, au clavier ou sur écran tactile pour découvrir un extrait du mémoire.
 
 ## Citer l’ouvrage
 
