@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Sable et l’Infini — Mémoire d’un exil mathématique</title>
+<meta name="description" content="Mémoire autobiographique de Mohamed Alfaki Aboubacrine Assadek : de Gargando à Angers, le parcours d’un chercheur.">
+<style>
+  :root { --navy:#111b30; --gold:#b8955a; --paper:#fcfbf9; --ink:#222836; --muted:#8a7a5e; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; background:var(--paper); color:var(--ink); line-height:1.8; }
+  .eyebrow { letter-spacing:.35em; text-transform:uppercase; font-size:.75rem; color:var(--gold); }
+  .rule { width:110px; height:2px; background:var(--gold); border:0; margin:1.5rem auto; }
+  .ornament { color:var(--gold); letter-spacing:1.2em; text-align:center; }
+
+  header.hero { background:var(--navy); color:#fff; text-align:center; padding:4rem 1.5rem; }
+  .frame { max-width:760px; margin:0 auto; padding:4rem 1.5rem; border:2px solid var(--gold); outline:1px solid #5b5240; outline-offset:-12px; }
+  .hero h1 { font-weight:400; font-size:clamp(2.4rem,7vw,4rem); line-height:1.15; margin:2rem 0 1rem; letter-spacing:.05em; }
+  .hero .sub { font-style:italic; color:#d8d0bd; font-size:1.25rem; }
+  .hero .by { text-transform:uppercase; letter-spacing:.3em; font-size:.75rem; color:#9b8d72; margin-top:2.5rem; }
+  .hero .author { font-size:1.35rem; letter-spacing:.06em; }
+  .hero .tag { font-style:italic; color:#a89c84; margin-top:2.5rem; font-size:.95rem; }
+  .btn { display:inline-block; margin-top:2rem; padding:.8rem 2rem; border:1px solid var(--gold); color:var(--gold); text-decoration:none; letter-spacing:.2em; text-transform:uppercase; font-size:.8rem; transition:.2s; }
+  .btn + .btn { margin-left:.8rem; }
+  .btn:hover { background:var(--gold); color:var(--navy); }
+
+  section { max-width:760px; margin:0 auto; padding:4rem 1.5rem; }
+  h2 { font-weight:400; text-align:center; font-size:2rem; margin:.5rem 0 0; color:var(--navy); letter-spacing:.04em; }
+  .dedication { text-align:center; font-style:italic; color:#555; font-size:1.1rem; }
+  .synopsis p:first-of-type::first-letter { font-size:3.4rem; float:left; line-height:1; padding:.1em .12em 0 0; color:#8b6b3e; }
+  .synopsis p { text-align:justify; }
+
+  .toc { list-style:none; padding:0; margin:2.5rem 0 0; }
+  .toc li { padding:1rem 0; border-bottom:1px dotted #c9bda5; }
+  .toc small { display:block; letter-spacing:.3em; text-transform:uppercase; font-size:.7rem; color:var(--muted); }
+  .toc span { font-size:1.2rem; }
+
+  blockquote { margin:2rem 0; padding:2rem; background:#f3efe7; border-top:1px solid var(--gold); border-bottom:1px solid var(--gold); text-align:center; font-style:italic; }
+  blockquote cite { display:block; margin-top:1rem; font-style:normal; letter-spacing:.25em; font-size:.75rem; color:var(--muted); text-transform:uppercase; }
+
+  .timeline { border-left:1px solid var(--gold); margin:2.5rem 0 0 6.5rem; padding:0; list-style:none; }
+  .timeline li { position:relative; padding:0 0 1.5rem 1.5rem; }
+  .timeline b.date { position:absolute; right:100%; margin-right:1.5rem; width:6rem; text-align:right; color:#8b6b3e; font-size:.9rem; line-height:1.8; }
+  @media (max-width:640px) {
+    .timeline { margin-left:0; border:0; }
+    .timeline li { border-left:2px solid var(--gold); padding-left:1rem; margin-bottom:1rem; }
+    .timeline b.date { position:static; display:block; width:auto; margin:0; text-align:left; }
+  }
+
+  .about { background:var(--navy); color:#e8e3d6; max-width:none; }
+  .about > div { max-width:680px; margin:0 auto; }
+  .about h2, .about strong { color:#fff; }
+  footer { text-align:center; padding:2rem 1rem; font-size:.85rem; color:var(--muted); }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="frame">
+    <div class="ornament">◇ ◇ ◇</div>
+    <p class="eyebrow" style="margin-top:2.5rem">Mémoire autobiographique</p>
+    <h1>Le Sable<br>et l’Infini</h1>
+    <p class="sub">Mémoire d’un exil mathématique</p>
+    <hr class="rule">
+    <p class="by">Récit de</p>
+    <p class="author">Mohamed Alfaki Aboubacrine Assadek</p>
+    <p class="tag">De Gargando à Angers • Parcours d’un chercheur</p>
+    <a class="btn" href="#synopsis">Découvrir le livre</a>
+    <a class="btn" href="https://doi.org/10.5281/zenodo.25163273" target="_blank" rel="noopener">Lire sur Zenodo</a>
+  </div>
+</header>
+
+<section>
+  <p class="dedication">« Aux dunes silencieuses de l’enfance,<br>
+  aux tentes de l’attente où vacillait la lampe,<br>
+  et à l’universalité des nombres qui n’ont jamais connu de frontières. »</p>
+  <p class="ornament">◇</p>
+</section>
+
+<section id="synopsis" class="synopsis">
+  <p class="eyebrow" style="text-align:center">Présentation</p>
+  <h2>Un récit lumineux</h2>
+  <hr class="rule">
+  <p>Des horizons infinis du Sahel aux amphithéâtres de l’Université d’Angers, ce mémoire retrace le destin singulier d’un enfant touareg des Kel Ansar contraint à l’exil par les tourments de l’histoire.</p>
+  <p>Sous les tentes du camp de réfugiés de M’Berra comme dans le silence des bibliothèques universitaires, les mathématiques deviennent bien plus qu’une discipline : un refuge, une langue universelle sans frontières et le levier d’une reconstruction patiente. Un récit lumineux sur la résilience, la transmission et la puissance libératrice du savoir.</p>
+  <blockquote>
+    « Quoi que tu rêves d’entreprendre, commence-le. L’audace a du génie, du pouvoir, de la magie. »
+    <cite>Johann Wolfgang von Goethe</cite>
+  </blockquote>
+</section>
+
+<section id="sommaire">
+  <p class="eyebrow" style="text-align:center">Sommaire</p>
+  <h2>Table des matières</h2>
+  <hr class="rule">
+  <ol class="toc">
+    <li><small>Chapitre I</small><span>L’encre et le désert</span></li>
+    <li><small>Chapitre II</small><span>Les rives de la Maine</span></li>
+    <li><small>Chapitre III</small><span>La poésie du hasard</span></li>
+    <li><small>Chapitre IV</small><span>L’horizon retrouvé</span></li>
+    <li><small>Annexe</small><span>Repères biographiques</span></li>
+  </ol>
+</section>
+
+<section id="reperes">
+  <p class="eyebrow" style="text-align:center">Annexe</p>
+  <h2>Repères biographiques</h2>
+  <hr class="rule">
+  <ul class="timeline">
+    <li><b class="date">1997</b><b>Naissance au Mali</b> au sein de la tribu touarègue des Kel Ansar. Enfance partagée entre Bamako et Gargando.</li>
+    <li><b class="date">Adolescence</b><b>Exil en Mauritanie</b> au camp de réfugiés de M’Berra suite aux crises sécuritaires au Mali. Obtention du Diplôme d’Études Fondamentales (DEF).</li>
+    <li><b class="date">Septembre 2016</b><b>Arrivée en France</b> après l’obtention du baccalauréat. Installation à Angers en tant que demandeur d’asile et inscription en licence de mathématiques.</li>
+    <li><b class="date">2017 – 2019</b><b>Engagement pédagogique et licence :</b> soutien scolaire bénévole, tutorat universitaire, obtention du statut de réfugié et validation de la licence de mathématiques.</li>
+    <li><b class="date">2019 – 2021</b><b>Master recherche</b> en mathématiques (option Analyse et Probabilités) à l’Université d’Angers.</li>
+    <li><b class="date">Octobre 2021</b><b>Début du doctorat</b> au Laboratoire Angevin de Recherche en Mathématiques (LAREMA).</li>
+    <li><b class="date">2021 – 2025</b><b>Recherche et enseignement :</b> travaux sur les dynamiques non linéaires de McKean-Vlasov, acquisition de la nationalité française et charges d’enseignement (DCACE puis ATER).</li>
+    <li><b class="date">29 sept. 2025</b><b>Soutenance de thèse</b> de doctorat en mathématiques à l’Université d’Angers.</li>
+    <li><b class="date">2025 – 2026</b><b>Enseignant-chercheur contractuel</b> à l’Université d’Angers et membre du LAREMA.</li>
+    <li><b class="date">Aujourd’hui</b><b>Enseignant-chercheur</b> en mathématiques, qualifié aux fonctions de maître de conférences (sections CNU 25 et 26).</li>
+  </ul>
+</section>
+
+<section class="about" id="auteur">
+  <div>
+    <p class="eyebrow" style="text-align:center">L’auteur</p>
+    <h2>Mohamed Alfaki Aboubacrine Assadek</h2>
+    <hr class="rule">
+    <p>Né en 1997 au Mali, <strong>Mohamed Alfaki Aboubacrine Assadek</strong> est docteur en mathématiques (Université d’Angers, LAREMA) et enseignant-chercheur. Ses recherches portent sur les probabilités et l’étude en temps long des dynamiques non linéaires de type McKean-Vlasov.</p>
+  </div>
+</section>
+
+<section id="citer" style="text-align:center">
+  <p class="eyebrow">Citer cet ouvrage</p>
+  <p>Aboubacrine Assadek, M. A. (2026). <em>Le Sable et l’Infini</em>. Zenodo.
+  <a href="https://doi.org/10.5281/zenodo.25163273" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25163273</a></p>
+</section>
+
+<footer>© Mohamed Alfaki Aboubacrine Assadek — Le Sable et l’Infini • Mémoire autobiographique, édition intégrale</footer>
+
+</body>
+</html>
