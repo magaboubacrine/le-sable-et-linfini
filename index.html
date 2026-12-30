@@ -35,6 +35,36 @@
   .toc li { padding:1rem 0; border-bottom:1px dotted #c9bda5; }
   .toc small { display:block; letter-spacing:.3em; text-transform:uppercase; font-size:.7rem; color:var(--muted); }
   .toc span { font-size:1.2rem; }
+  .toc a { color:inherit; text-decoration-color:#c9bda5; text-underline-offset:.2em; }
+  .toc a:hover { color:#8b6b3e; }
+
+  .chapters { max-width:1100px; }
+  .chapters-intro { max-width:620px; margin:1.5rem auto 2.5rem; text-align:center; }
+  .chapter-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:1.5rem; align-items:start; }
+  .chapter { background:#fff; border:1px solid #e1d8c8; scroll-margin-top:1rem; }
+  .chapter summary { cursor:pointer; list-style:none; }
+  .chapter summary::-webkit-details-marker { display:none; }
+  .chapter summary:focus-visible { outline:3px solid #8b6b3e; outline-offset:3px; }
+  .chapter-art { display:block; width:100%; height:auto; background:var(--navy); }
+  .chapter-art .reveal { opacity:.15; transition:opacity .5s ease; }
+  .chapter-art .lift { transition:transform .5s ease; }
+  .chapter[open] .reveal { opacity:1; }
+  .chapter[open] .lift { transform:translateY(-15px); }
+  .chapter-heading { display:block; padding:1.5rem 1.5rem 1.25rem; }
+  .chapter-heading small { display:block; color:#806743; text-transform:uppercase; letter-spacing:.25em; font-size:.7rem; }
+  .chapter-heading strong { display:block; color:var(--navy); font-size:1.35rem; font-weight:400; }
+  .chapter-action { display:block; margin-top:.75rem; color:#806743; font-size:.85rem; }
+  .chapter-action::before { content:"+ "; font-size:1.1rem; }
+  .chapter[open] .chapter-action::before { content:"− "; }
+  .chapter-content { padding:0 1.5rem 1.5rem; }
+  .chapter-content p { margin:0; border-top:1px solid #e1d8c8; padding-top:1rem; }
+  @media (max-width:640px) {
+    .chapter-grid { grid-template-columns:1fr; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    html { scroll-behavior:auto; }
+    .chapter-art .reveal, .chapter-art .lift { transition:none; }
+  }
 
   blockquote { margin:2rem 0; padding:2rem; background:#f3efe7; border-top:1px solid var(--gold); border-bottom:1px solid var(--gold); text-align:center; font-style:italic; }
   blockquote cite { display:block; margin-top:1rem; font-style:normal; letter-spacing:.25em; font-size:.75rem; color:var(--muted); text-transform:uppercase; }
@@ -95,12 +125,91 @@
   <h2>Table des matières</h2>
   <hr class="rule">
   <ol class="toc">
-    <li><small>Chapitre I</small><span>L’encre et le désert</span></li>
-    <li><small>Chapitre II</small><span>Les rives de la Maine</span></li>
-    <li><small>Chapitre III</small><span>La poésie du hasard</span></li>
-    <li><small>Chapitre IV</small><span>L’horizon retrouvé</span></li>
-    <li><small>Annexe</small><span>Repères biographiques</span></li>
+    <li><small>Chapitre I</small><span><a href="#chapitre-1">L’encre et le désert</a></span></li>
+    <li><small>Chapitre II</small><span><a href="#chapitre-2">Les rives de la Maine</a></span></li>
+    <li><small>Chapitre III</small><span><a href="#chapitre-3">La poésie du hasard</a></span></li>
+    <li><small>Chapitre IV</small><span><a href="#chapitre-4">L’horizon retrouvé</a></span></li>
+    <li><small>Annexe</small><span><a href="#reperes">Repères biographiques</a></span></li>
   </ol>
+</section>
+
+<section class="chapters" aria-labelledby="chapters-title">
+  <p class="eyebrow" style="text-align:center">Un voyage en quatre tableaux</p>
+  <h2 id="chapters-title">Au fil des chapitres</h2>
+  <hr class="rule">
+  <p class="chapters-intro">Du désert aux amphithéâtres, découvrez les étapes du récit. Sélectionnez une illustration pour révéler son histoire.</p>
+  <div class="chapter-grid">
+    <details class="chapter" id="chapitre-1">
+      <summary>
+        <svg class="chapter-art" viewBox="0 0 540 270" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="desert-sky" x2="0" y2="1"><stop stop-color="#17243c"/><stop offset="1" stop-color="#75525a"/></linearGradient>
+            <linearGradient id="desert-sand" x2="1" y2="1"><stop stop-color="#d5aa72"/><stop offset="1" stop-color="#9d6f4f"/></linearGradient>
+          </defs>
+          <rect width="540" height="270" fill="url(#desert-sky)"/>
+          <g class="reveal" fill="#f3deb1"><circle cx="64" cy="51" r="2"/><circle cx="143" cy="36" r="1.5"/><circle cx="381" cy="49" r="2"/><circle cx="460" cy="81" r="1.5"/><circle cx="303" cy="24" r="1.5"/></g>
+          <circle class="lift" cx="265" cy="155" r="48" fill="#e1bb83" opacity=".85"/>
+          <path d="M0 181 Q105 118 216 181 T540 157 V270 H0Z" fill="#bd8a61"/>
+          <path d="M0 220 Q155 148 303 209 T540 195 V270 H0Z" fill="url(#desert-sand)"/>
+          <path d="M190 219 q32 -16 65 0 v31 q-32 -16 -65 0z M255 219 q32 -16 65 0 v31 q-33 -16 -65 0z" fill="#f3e3c8" stroke="#72533d" stroke-width="2"/>
+          <path d="M255 219 v31" stroke="#72533d" stroke-width="2"/>
+          <path class="reveal" d="M212 227 l28 -4 M212 234 l28 -3 M270 224 l30 2 M270 231 l30 3" stroke="#9d7657" stroke-width="2" fill="none"/>
+        </svg>
+        <span class="chapter-heading"><small>Chapitre I</small><strong>L’encre et le désert</strong><span class="chapter-action">Explorer ce tableau</span></span>
+      </summary>
+      <div class="chapter-content"><p>Des dunes de Gargando aux tentes de M’Berra, l’étude devient un refuge et une fenêtre ouverte sur le monde.</p></div>
+    </details>
+
+    <details class="chapter" id="chapitre-2">
+      <summary>
+        <svg class="chapter-art" viewBox="0 0 540 270" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="maine-sky" x2="0" y2="1"><stop stop-color="#1b2c47"/><stop offset="1" stop-color="#6e7c86"/></linearGradient></defs>
+          <rect width="540" height="270" fill="url(#maine-sky)"/>
+          <circle class="lift" cx="412" cy="70" r="31" fill="#e8d2a6"/>
+          <path d="M0 177 L0 145 38 145 38 123 67 104 96 123 96 145 115 145 115 111 150 86 184 111 184 145 214 145 214 128 247 105 280 128 280 145 310 145 310 118 338 101 366 118 366 145 390 145 390 130 420 110 450 130 450 145 485 145 485 122 512 106 540 122 540 177Z" fill="#ddd5c5"/>
+          <g class="reveal" fill="#e8bf79"><path d="M52 136h10v13H52z M72 136h10v13H72z M140 119h10v15h-10z M157 119h10v15h-10z M239 136h10v13h-10z M324 128h10v14h-10z M405 137h10v12h-10z M498 131h10v13h-10z"/></g>
+          <path d="M0 177 Q135 167 270 177 T540 177 V270 H0Z" fill="#385a6e"/>
+          <path d="M0 215 Q65 207 130 215 T260 215 T390 215 T540 215 M0 244 Q65 236 130 244 T260 244 T390 244 T540 244" fill="none" stroke="#a8b7b2" stroke-width="2" opacity=".6"/>
+          <path d="M75 186 Q155 147 235 186 Q315 147 395 186 Q445 158 500 186" fill="none" stroke="#c7bca9" stroke-width="9"/>
+          <path d="M75 186 H500" stroke="#e4d7bf" stroke-width="7"/>
+        </svg>
+        <span class="chapter-heading"><small>Chapitre II</small><strong>Les rives de la Maine</strong><span class="chapter-action">Explorer ce tableau</span></span>
+      </summary>
+      <div class="chapter-content"><p>À Angers, le chemin des études et de l’asile se prolonge dans la rencontre avec les autres et la transmission du savoir.</p></div>
+    </details>
+
+    <details class="chapter" id="chapitre-3">
+      <summary>
+        <svg class="chapter-art" viewBox="0 0 540 270" aria-hidden="true" focusable="false">
+          <defs><radialGradient id="particle-sky"><stop stop-color="#30445a"/><stop offset="1" stop-color="#111b30"/></radialGradient></defs>
+          <rect width="540" height="270" fill="url(#particle-sky)"/>
+          <g fill="none" stroke="#a78b63" stroke-width="1" opacity=".5"><ellipse cx="270" cy="135" rx="190" ry="71" transform="rotate(-18 270 135)"/><ellipse cx="270" cy="135" rx="190" ry="71" transform="rotate(18 270 135)"/><ellipse cx="270" cy="135" rx="130" ry="105"/></g>
+          <g class="reveal" fill="none" stroke="#e4c793" stroke-width="1.5"><path d="M100 137 L190 73 L270 135 L340 78 L438 126 L350 184 L270 135 L189 190 Z"/><path d="M190 73 L350 184 M189 190 L340 78"/></g>
+          <g fill="#e8cf9f"><circle cx="100" cy="137" r="5"/><circle cx="190" cy="73" r="6"/><circle cx="270" cy="135" r="12"/><circle cx="340" cy="78" r="5"/><circle cx="438" cy="126" r="7"/><circle cx="350" cy="184" r="6"/><circle cx="189" cy="190" r="7"/></g>
+          <g class="lift" fill="#f8ead2"><circle cx="144" cy="94" r="2"/><circle cx="415" cy="73" r="2"/><circle cx="114" cy="210" r="2"/><circle cx="400" cy="215" r="2"/><circle cx="284" cy="45" r="2"/></g>
+        </svg>
+        <span class="chapter-heading"><small>Chapitre III</small><strong>La poésie du hasard</strong><span class="chapter-action">Explorer ce tableau</span></span>
+      </summary>
+      <div class="chapter-content"><p>Les probabilités et les dynamiques de McKean-Vlasov évoquent un monde de particules en interaction. Ce tableau en propose une image poétique, non une simulation scientifique.</p></div>
+    </details>
+
+    <details class="chapter" id="chapitre-4">
+      <summary>
+        <svg class="chapter-art" viewBox="0 0 540 270" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="horizon-sky" x2="0" y2="1"><stop stop-color="#1c2a43"/><stop offset="1" stop-color="#c49376"/></linearGradient></defs>
+          <rect width="540" height="270" fill="url(#horizon-sky)"/>
+          <g class="reveal" fill="#fff1cd"><circle cx="105" cy="55" r="2"/><circle cx="165" cy="35" r="1.5"/><circle cx="400" cy="50" r="2"/><circle cx="462" cy="86" r="1.5"/></g>
+          <circle class="lift" cx="270" cy="166" r="55" fill="#f1d09b"/>
+          <path d="M0 190 Q135 169 270 190 T540 190 V270 H0Z" fill="#a7775f"/>
+          <path d="M0 221 Q140 184 270 225 T540 215 V270 H0Z" fill="#644d50"/>
+          <path d="M200 205 q70 -57 140 0 q-70 57 -140 0z M200 205 q-70 -57 -140 0 q70 57 140 0z" fill="none" stroke="#ead5af" stroke-width="5" transform="translate(70 -2) scale(.8)"/>
+          <path d="M66 242 H474" stroke="#d8b88b" stroke-width="1" opacity=".6"/>
+        </svg>
+        <span class="chapter-heading"><small>Chapitre IV</small><strong>L’horizon retrouvé</strong><span class="chapter-action">Explorer ce tableau</span></span>
+      </summary>
+      <div class="chapter-content"><p>La soutenance de thèse, le 29 septembre 2025, relie les étapes du parcours et ouvre un nouvel horizon d’enseignement et de recherche.</p></div>
+    </details>
+  </div>
 </section>
 
 <section id="reperes">

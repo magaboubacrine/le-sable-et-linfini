@@ -12,6 +12,8 @@ L’ouvrage est disponible sur [Zenodo](https://doi.org/10.5281/zenodo.25163273)
 
 Ce dépôt contient une page de présentation du livre dans le fichier [`index.html`](index.html). Pour la consulter en local, ouvrez ce fichier dans un navigateur. Aucun outil ni aucune dépendance ne sont nécessaires.
 
+La page propose une illustration interactive pour chacun des quatre chapitres. Sélectionnez un tableau à la souris, au clavier ou sur écran tactile pour découvrir le texte qui l’accompagne.
+
 ## Citer l’ouvrage
 
 Aboubacrine Assadek, M. A. (2026). *Le Sable et l’Infini*. Zenodo. https://doi.org/10.5281/zenodo.25163273
