@@ -31,6 +31,20 @@
   .synopsis p:first-of-type::first-letter { font-size:3.4rem; float:left; line-height:1; padding:.1em .12em 0 0; color:#8b6b3e; }
   .synopsis p { text-align:justify; }
 
+  .journey-section { max-width:1100px; }
+  .journey-intro { max-width:620px; margin:1.5rem auto 2.5rem; text-align:center; }
+  .journey { list-style:none; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:1.5rem; padding:0; margin:0; }
+  .journey li { position:relative; border-top:2px solid #c1a47a; padding-top:1.5rem; }
+  .journey li::before { content:""; position:absolute; top:-.4rem; left:0; width:.65rem; height:.65rem; background:#8b6b3e; border-radius:50%; }
+  .journey small { display:block; color:#806743; text-transform:uppercase; letter-spacing:.15em; font-size:.7rem; }
+  .journey a { color:var(--navy); font-size:1.25rem; text-decoration-color:#c9bda5; text-underline-offset:.2em; }
+  .journey p { margin:.5rem 0 0; font-size:.95rem; }
+  @media (max-width:640px) {
+    .journey { grid-template-columns:1fr; gap:0; padding-left:.4rem; }
+    .journey li { border-top:0; border-left:2px solid #c1a47a; padding:0 0 1.75rem 1.5rem; }
+    .journey li::before { top:.45rem; left:-.4rem; }
+  }
+
   .toc { list-style:none; padding:0; margin:2.5rem 0 0; }
   .toc li { padding:1rem 0; border-bottom:1px dotted #c9bda5; }
   .toc small { display:block; letter-spacing:.3em; text-transform:uppercase; font-size:.7rem; color:var(--muted); }
@@ -57,7 +71,9 @@
   .chapter-action::before { content:"+ "; font-size:1.1rem; }
   .chapter[open] .chapter-action::before { content:"− "; }
   .chapter-content { padding:0 1.5rem 1.5rem; }
-  .chapter-content p { margin:0; border-top:1px solid #e1d8c8; padding-top:1rem; }
+  .chapter-content > p { margin:0; border-top:1px solid #e1d8c8; padding-top:1rem; }
+  .chapter-content blockquote { margin:1.25rem 0 0; padding:1.25rem; font-size:1rem; }
+  .chapter-content blockquote cite { letter-spacing:.1em; }
   @media (max-width:640px) {
     .chapter-grid { grid-template-columns:1fr; }
   }
@@ -120,6 +136,19 @@
   </blockquote>
 </section>
 
+<section class="journey-section" aria-labelledby="journey-title">
+  <p class="eyebrow" style="text-align:center">Un chemin, plusieurs horizons</p>
+  <h2 id="journey-title">De Gargando à Angers</h2>
+  <hr class="rule">
+  <p class="journey-intro">Quatre étapes d’un parcours où l’étude accompagne l’exil, puis devient recherche et transmission.</p>
+  <ol class="journey">
+    <li><small>Enfance · Mali</small><a href="#chapitre-1">Gargando</a><p>Entre Bamako et Gargando, les livres et les chiffres ouvrent des horizons.</p></li>
+    <li><small>Adolescence · Mauritanie</small><a href="#chapitre-1">M’Berra</a><p>Au camp de réfugiés, l’étude devient un refuge ; le diplôme d’études fondamentales est une première victoire.</p></li>
+    <li><small>Septembre 2016 · France</small><a href="#chapitre-2">Angers</a><p>Une nouvelle vie commence, avec les études de mathématiques et le désir de transmettre.</p></li>
+    <li><small>29 septembre 2025 · France</small><a href="#chapitre-4">La soutenance</a><p>À Angers, le doctorat relie les étapes du chemin et ouvre un nouvel horizon.</p></li>
+  </ol>
+</section>
+
 <section id="sommaire">
   <p class="eyebrow" style="text-align:center">Sommaire</p>
   <h2>Table des matières</h2>
@@ -157,7 +186,10 @@
         </svg>
         <span class="chapter-heading"><small>Chapitre I</small><strong>L’encre et le désert</strong><span class="chapter-action">Explorer ce tableau</span></span>
       </summary>
-      <div class="chapter-content"><p>Des dunes de Gargando aux tentes de M’Berra, l’étude devient un refuge et une fenêtre ouverte sur le monde.</p></div>
+      <div class="chapter-content">
+        <p>Des dunes de Gargando aux tentes de M’Berra, l’étude devient un refuge et une fenêtre ouverte sur le monde.</p>
+        <blockquote>« C’est dans cette précarité, porté par une obstination silencieuse, que j’ai décroché mon Diplôme d’Études Fondamentales — ma première victoire contre la fatalité. »<cite>L’encre et le désert · p. 4</cite></blockquote>
+      </div>
     </details>
 
     <details class="chapter" id="chapitre-2">
@@ -175,7 +207,10 @@
         </svg>
         <span class="chapter-heading"><small>Chapitre II</small><strong>Les rives de la Maine</strong><span class="chapter-action">Explorer ce tableau</span></span>
       </summary>
-      <div class="chapter-content"><p>À Angers, le chemin des études et de l’asile se prolonge dans la rencontre avec les autres et la transmission du savoir.</p></div>
+      <div class="chapter-content">
+        <p>À Angers, le chemin des études et de l’asile se prolonge dans la rencontre avec les autres et la transmission du savoir.</p>
+        <blockquote>« Dans le silence des amphithéâtres, j’ai découvert que les mathématiques possédaient cette grâce universelle de ne jamais demander de passeport. »<cite>Les rives de la Maine · p. 5</cite></blockquote>
+      </div>
     </details>
 
     <details class="chapter" id="chapitre-3">
@@ -190,7 +225,10 @@
         </svg>
         <span class="chapter-heading"><small>Chapitre III</small><strong>La poésie du hasard</strong><span class="chapter-action">Explorer ce tableau</span></span>
       </summary>
-      <div class="chapter-content"><p>Les probabilités et les dynamiques de McKean-Vlasov évoquent un monde de particules en interaction. Ce tableau en propose une image poétique, non une simulation scientifique.</p></div>
+      <div class="chapter-content">
+        <p>Les probabilités et les dynamiques de McKean-Vlasov évoquent un monde de particules en interaction. Ce tableau en propose une image poétique, non une simulation scientifique.</p>
+        <blockquote>« Derrière la rigueur glacée des équations se cache pourtant une image presque poétique : celle d’une multitude de particules en interaction constante, s’influençant les unes les autres dans une danse invisible, cherchant leur équilibre sur le temps long. »<cite>La poésie du hasard · p. 6</cite></blockquote>
+      </div>
     </details>
 
     <details class="chapter" id="chapitre-4">
@@ -207,7 +245,10 @@
         </svg>
         <span class="chapter-heading"><small>Chapitre IV</small><strong>L’horizon retrouvé</strong><span class="chapter-action">Explorer ce tableau</span></span>
       </summary>
-      <div class="chapter-content"><p>La soutenance de thèse, le 29 septembre 2025, relie les étapes du parcours et ouvre un nouvel horizon d’enseignement et de recherche.</p></div>
+      <div class="chapter-content">
+        <p>La soutenance de thèse, le 29 septembre 2025, relie les étapes du parcours et ouvre un nouvel horizon d’enseignement et de recherche.</p>
+        <blockquote>« L’enfant de Gargando, l’adolescent de M’Berra et le chercheur d’Angers ne faisaient plus qu’un. »<cite>L’horizon retrouvé · p. 7</cite></blockquote>
+      </div>
     </details>
   </div>
 </section>
@@ -245,7 +286,7 @@
   <a href="https://doi.org/10.5281/zenodo.25163273" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.25163273</a></p>
 </section>
 
-<footer>© Mohamed Alfaki Aboubacrine Assadek — Le Sable et l’Infini • Mémoire autobiographique, édition intégrale</footer>
+<footer>© Mohamed Alfaki Aboubacrine Assadek — Le Sable et l’Infini • Présentation du mémoire autobiographique</footer>
 
 </body>
 </html>
